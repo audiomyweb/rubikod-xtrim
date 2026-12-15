@@ -9,7 +9,7 @@ X’TRIM combines three oscillators, rhythmic modulation and spacious effects in
 
 **Free download. Optional donations.** This repository distributes the compiled MPC plugin and its presets. The source code is not distributed.
 
-[Download the v1.2.0 MPC package](downloads/XTRIM-v1.2.0-MPC.zip?raw=1) · [Listen to the Nordwerk demo](assets/XTRIM-Nordwerk-Demo.mp3?raw=1) · [Présentation française](docs/Presentation-FR.md)
+[♥ Support on PayPal](https://www.paypal.com/paypalme/YannickMusslin) · [Download the v1.2.0 MPC package](downloads/XTRIM-v1.2.0-MPC.zip?raw=1) · [Listen to the Nordwerk demo](assets/XTRIM-Nordwerk-Demo.mp3?raw=1) · [Présentation française](docs/Presentation-FR.md)
 
 ## Sound collections
 
@@ -55,7 +55,9 @@ v1.2.0 identifies this content and Orbital skin release, based on the Signature 
 
 ## Support
 
-An optional donation link will be added when configured. No payment is required to download the plugin.
+[Support MÜSSLIN / RubiKod on PayPal](https://www.paypal.com/paypalme/YannickMusslin)
+
+Donations are optional, with no fixed amount. No payment is required to download X’TRIM and all 412 presets.
 
 ## Credits
 
