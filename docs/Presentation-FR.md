@@ -17,7 +17,7 @@ La version 1.2.0 regroupe 412 presets. Des basses profondes, accords, plucks, le
 - Skin Orbital avec numéro v1.2.0.
 
 ### Disponibilité
-Téléchargement gratuit du plugin compilé et de ses 412 presets. Aucun paiement nécessaire. Un lien de don facultatif pourra être ajouté ultérieurement. Le code source reste privé.
+Téléchargement gratuit du plugin compilé et de ses 412 presets. Aucun paiement nécessaire. [Soutenir MÜSSLIN / RubiKod sur PayPal](https://www.paypal.com/paypalme/YannickMusslin). Le soutien est facultatif et le montant reste libre. Le code source reste privé.
 
 ### Compatibilité et tests
 MPC autonome avec MPC OS 3.10.1 ou ultérieur et External Plugin Support activé. Le paquet fournit des bibliothèques ARM 32 et 64 bits. Les versions antérieures de X’TRIM ont été utilisées sur une MPC One G2. La version complète 1.2.0 et sa banque Nordwerk sont validées dans le simulateur du SDK et restent à confirmer sur matériel avant toute mention de compatibilité vérifiée.
