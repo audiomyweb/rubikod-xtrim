@@ -7,7 +7,7 @@
 
 X’TRIM combines three oscillators, rhythmic modulation and spacious effects in a touch interface built for standalone MPC. Play a chord, shape the spectrum, build a pulse, or move from a crystalline pluck to a widescreen pad.
 
-The planned release is **free to download, with an optional donation**. The project is currently being prepared for public release.
+**Free download. Optional donations.** This repository distributes the compiled MPC plugin and its presets. The source code is not distributed.
 
 [Download the v1.2.0 MPC package](downloads/XTRIM-v1.2.0-MPC.zip?raw=1) · [Listen to the Nordwerk demo](assets/XTRIM-Nordwerk-Demo.mp3?raw=1) · [Présentation française](docs/Presentation-FR.md)
 
@@ -55,10 +55,10 @@ v1.2.0 identifies this content and Orbital skin release, based on the Signature 
 
 ## Support
 
-An optional donation link will be added when configured. Downloading the plugin is intended to remain free.
+An optional donation link will be added when configured. No payment is required to download the plugin.
 
-## Credits and licensing status
+## Credits
 
 Creative direction by **MÜSSLIN / RubiKod**. AI-assisted development based on the inMusic MPC Plugin Builder SDK and the author's X’TRIM sources. Independent project, not endorsed by inMusic.
 
-The SDK's MIT notice is preserved in the package. X’TRIM's own distribution licence is still to be selected before public release; this private staging repository does not assign a new licence to the author's material.
+The SDK's MIT notice is preserved in the package. The compiled X’TRIM plugin is provided as a free download. This repository does not publish the source code.
