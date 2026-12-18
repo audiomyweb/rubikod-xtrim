@@ -1,66 +1,55 @@
-# MÜSSLIN X’TRIM
-### Electronic synthesis for standalone MPC
+# MÜSSLIN X’TRIM 1.6.0
+### Electronic synthesis for standalone Akai MPC
 
-![X’TRIM Orbital interface](assets/XTRIM-Orbital.png)
+![X’TRIM 1.6.0 — six native SDK interface previews](https://www.musslin.com/assets/XTRIM_v1.6.0_6_Pages.png)
 
-**412 presets · 8 voices · Stereo unison · Spectral morphing · Wavefolding**
+**612 presets · 145 parameter IDs retained · six redesigned pages · MPC Plugin Builder SDK 1.2**
 
-X’TRIM combines three oscillators, rhythmic modulation and spacious effects in a touch interface built for standalone MPC. Play a chord, shape the spectrum, build a pulse, or move from a crystalline pluck to a widescreen pad.
+X’TRIM is an independent synthesizer for standalone MPC, built for melodic electronic music. The 1.6.0 release introduces a redesigned static cyan/violet interface while retaining the existing synthesis engine and sound library.
 
-**Free download. Optional donations.** This repository distributes the compiled MPC plugin and its presets. The source code is not distributed.
+**Current release — successfully tested on the creator’s MPC (MPC OS 3.11).** Free download via MÜSSLIN, with email registration and optional donations.
 
-[♥ Support on PayPal](https://www.paypal.com/paypalme/YannickMusslin) · [Download the v1.2.0 MPC package](downloads/XTRIM-v1.2.0-MPC.zip?raw=1) · [Listen to the Nordwerk demo](assets/XTRIM-Nordwerk-Demo.mp3?raw=1) · [Présentation française](docs/Presentation-FR.md)
+[Download X’TRIM 1.6.0](https://www.musslin.com/members?product=xtrim-1-6-0) · [Product page / six pages](https://www.musslin.com/product-xtrim-1-6-0.html) · [French installation guide](https://www.musslin.com/downloads/XTRIM_v1.6.0_Guide_FR.md) · [Technical tests (FR)](https://www.musslin.com/downloads/XTRIM_v1.6.0_Resultats_FR.md) · [SHA-256](https://www.musslin.com/downloads/XTRIM_v1.6.0_SHA256.txt)
 
-## Sound collections
+## What's new in 1.6.0
 
-| Collection | Presets | Character |
-|---|---:|---|
-| Nocturne | 100 | Melodic, atmospheric, electronic |
-| Luxur | 100 | Chords, keys, stabs and deep house |
-| Flandex | 100 | Cyber basses, spectral textures, rhythmic gates |
-| Signature | 12 | Stereo unison and wavefolding |
-| Nordwerk | 100 | Majestic pads, cinematic brass and hyper-electro motion |
-
-## Instrument
-
-- Three oscillators and eight-note polyphony.
-- Table, Fold and Orbit spectra with morphing.
-- Stereo unison, detune and LFO-modulated wavefolding.
-- Multimode filter and two ADSR envelopes.
-- Tempo-aware LFO and 16-step rhythmic gate with A/B morph, swing and repeats.
-- Stereo chorus, ping-pong delay and stereo reverb.
-- Six Orbital touch pages with Q-Link mappings.
+- Six native pages: MAIN, FX, OSC, ENV, LFO and GATE.
+- New cyan/violet static skin and redistributed MAIN controls.
+- Removed touchscreen keyboard, global octave buttons, internal pitch/modulation wheels and associated note-generation/monitoring paths.
+- Preserved physical pads, external MIDI notes, pitch bend, CC1, sustain, expression and oscillator octave controls.
+- 612 presets and the order of 145 parameter IDs retained. Historical keyboard controls remain reserved but inactive; old project transpositions using those controls must be applied directly in MPC.
 
 ## Installation
 
-1. Back up your current X’TRIM folder and personal presets.
-2. Unzip the download.
-3. Copy the **inner folder** named **RubiKod - VST - X-TRIM** directly into **VST2 Plugins** at the root of your SD/USB drive.
-4. Safely eject the drive, insert it into your MPC and restart.
-5. Choose **X-TRIM** in the external instrument list.
+1. Back up projects and personal presets. Power off the MPC before changing its SD card.
+2. Back up the existing **RubiKod - VST - X-TRIM** folder outside **VST2 Plugins**.
+3. Extract the MPC ZIP and copy the complete inner folder **RubiKod - VST - X-TRIM** to **VST2 Plugins** at the root of your SD/USB drive.
+4. Safely eject, reconnect and restart the MPC completely. Select X-TRIM in the external instrument list.
 
-Do not copy the outer ZIP extraction folder into VST2 Plugins. The plugin.json file must be directly inside RubiKod - VST - X-TRIM.
+Requires standalone MPC OS 3.10.1 or later with External Plugin Support enabled (Preferences → Enhancements (Beta) → Enable Enhancements). ARM32 and ARM64 libraries included. Not compatible with MPC Sample; no desktop VST3 or AU build.
 
-## Requirements
+## Technical validation
 
-Standalone MPC with MPC OS 3.10.1 or later and External Plugin Support enabled. ARM32 and ARM64 libraries are included. This package does not include a macOS/Windows DAW VST3 or AU build. Resource use depends on the number of instances, voices and effects.
+| Test | Result |
+|---|---|
+| SDK 1.2 | Unmodified framework and tools; native, ARM32, ARM64 builds |
+| Official SDK host at 44.1 kHz and 96 kHz | 19 PASS, 0 WARN, 0 FAIL at each configuration |
+| Full bank comparison vs. 1.5.0 | 612 presets, same compiler, bit-identical in the tested scenarios |
+| Q-Links | Mapping unchanged; 67 mapped slots target their own parameters in VST tests |
+| Physical MPC | Creator reports successful use on MPC OS 3.11; broader validation remains ongoing |
 
-## Release status
+MPC hardware behavior cannot be guaranteed from computer tests alone.
 
-The complete v1.2.0 package has passed SDK structure and preset checks. All 100 new Nordwerk sounds were rendered in simulation. Earlier builds were used on a user's MPC One G2. Full v1.2.0 hardware confirmation is pending.
+## Release history and known issue
 
-v1.2.0 identifies this content and Orbital skin release, based on the Signature 1.1 sound engine. The curve in the header is decorative. Previous X’TRIM 010 projects may require reassignment because the instrument name changed in Signature.
+- **1.6.0** — current release, creator-tested.
+- **1.5.0** — withdrawn. A host-level incident was reported: audio continued, but track management and Q-Links became unresponsive, including effects on Hype. The touchscreen keyboard was suspected; removing it coincides with improved behavior, but the root cause has not been established. [Technical issue #1](https://github.com/audiomyweb/rubikod-xtrim/issues/1).
+- **1.3** — earlier stable reference on [MÜSSLIN](https://www.musslin.com/laboratoire?lang=en#xtrim-13).
 
-[Release notes](docs/RELEASE-NOTES.md) · [SHA-256 checksum](downloads/SHA256SUMS.txt)
+Historical Orbital v1.2 assets and release notes remain in this repository for reference. The current compiled download is distributed through MÜSSLIN; this repository does not publish the source code.
 
 ## Support
 
-[Support MÜSSLIN / RubiKod on PayPal](https://www.paypal.com/paypalme/YannickMusslin)
+[Optional PayPal contribution](https://www.paypal.com/paypalme/YannickMusslin) · [MÜSSLIN](https://www.musslin.com)
 
-Donations are optional, with no fixed amount. No payment is required to download X’TRIM and all 412 presets.
-
-## Credits
-
-Creative direction by **MÜSSLIN / RubiKod**. AI-assisted development based on the inMusic MPC Plugin Builder SDK and the author's X’TRIM sources. Independent project, not endorsed by inMusic.
-
-The SDK's MIT notice is preserved in the package. The compiled X’TRIM plugin is provided as a free download. This repository does not publish the source code.
+Creative direction: **MÜSSLIN / RubiKod Records**. Independent AI-assisted development based on the inMusic MPC Plugin Builder SDK. Not endorsed by inMusic. The SDK's MIT notice and third-party notices are preserved in the package.
