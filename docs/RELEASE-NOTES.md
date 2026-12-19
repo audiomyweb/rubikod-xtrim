@@ -1,17 +1,11 @@
-# X’TRIM v1.2.0
-Content and skin update using the Signature 1.1 engine.
+# Publication du 19 décembre 2026
 
-- Adds 100 Nordwerk presets, numbered 312–411.
-- Preserves the previous 312 serialized preset states.
-- Includes the Orbital skin with the visible version label.
-- Packages ARM32 and ARM64 libraries under the existing X-TRIM plugin identity.
-- Includes a demonstration and checksum.
+Versions testées par le créateur sur sa MPC OS 3.11, publication des archives compilées autorisée.
 
-## Checks completed
-- 412 preset files validated against the plugin parameters.
-- SDK UI validation completed without errors or warnings.
-- All new Nordwerk sounds rendered in simulation.
-- Existing ARM libraries and the previous 312 preset state payloads verified unchanged from Signature.
+- X’TRIM 1.6.0 : 612 presets conservés, six pages natives, nouveau fond statique, suppression du clavier tactile, des boutons d’octave globaux et des molettes internes. MIDI externe conservé.
+- PHANTOM 1.0.1 : page STEPS supprimée, dix presets et moteur conservés, trois pages et Q-Links correspondants.
+- PHANTOM PUMP 1.1.0 : page CURVE supprimée, 64 nouveaux presets, 76 au total, trois pages, moteur et W1 conservés.
 
-## Remaining checks
-Confirm the complete release on the MPC One G2 and record the precise firmware version before describing it as hardware verified. More devices remain untested. No automatic migration is provided for personal X-TRIM 010 presets created under the earlier name.
+Les résultats techniques inclus dans les ZIP datent de la préparation des builds ; le retour matériel du créateur est postérieur. Le diagnostic racine de l’ancien blocage global X’TRIM/hôte n’est pas établi. Aucun certificat de compatibilité tous matériels ou zéro bug n’est annoncé. La disponibilité du routage KEY séparé de PHANTOM dépend du firmware/hôte.
+
+Les fichiers sources demeurent privés. Les licences et attributions des composants sont conservées dans chaque archive.
